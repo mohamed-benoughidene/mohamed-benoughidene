@@ -1,4 +1,4 @@
-![Mohammed Amin Benoughidene, AI trainer and evaluator](https://raw.githubusercontent.com/mohamed-benoughidene/mohamed-benoughidene/main/assets/header.svg)
+# Mohammed Amin Benoughidene
 
 AI trainer and evaluator. Business Law Master's. I build small AI tools and score their output against my own answer keys.
 
