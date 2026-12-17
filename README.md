@@ -14,7 +14,7 @@ I wrote the answer keys for Clause Tracer's test set: 10 contracts, 110 labels, 
 
 ## How I use AI
 
-AI coding assistants wrote most of the code. I wrote the specs, the rules they followed, and the evaluation.
+AI coding assistants write most of the code. I write the specs and the rules they follow, then evaluate what they produce.
 
 ## Languages
 
