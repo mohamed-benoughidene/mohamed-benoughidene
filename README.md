@@ -1,6 +1,6 @@
 # Mohammed Amin Benoughidene
 
-AI trainer and evaluator. Business Law Master's. I build small AI tools and score their output against my own answer keys.
+I'm an AI trainer with a Master's in Business Law. I build AI tools, then check their output against answer keys I write myself.
 
 ## What I'm working on
 
